@@ -1,0 +1,24 @@
+# Build output
+build/
+bin/
+obj/
+*.exe
+*.pdb
+*.dll
+*.cache
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# Generated keys / vault data / logs
+*.pub
+*.key
+*.pem
+id_*
+known_hosts
+vault.json
+blob.bin
+setup.log
+*.log

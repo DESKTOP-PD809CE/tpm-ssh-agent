@@ -1,0 +1,11 @@
+# Example snippet for %USERPROFILE%\.ssh\config (Win32-OpenSSH).
+
+Host myserver
+    HostName 203.0.113.10
+    User alice
+    Port 22
+    IdentityAgent //./pipe/tpm-ssh-agent
+    IdentitiesOnly yes
+    # Point this at the public key printed by "tpm-ssh-agent create-key".
+    # IdentitiesOnly requires an explicit IdentityFile to allow agent keys.
+    IdentityFile C:/Users/<you>/AppData/Local/TPM-SSH-Agent/tpm-agent.pub
