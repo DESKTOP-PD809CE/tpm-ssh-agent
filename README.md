@@ -157,4 +157,8 @@ If you must keep an Ed25519 key and want the key to stay out of the normal OS me
 
 ## License
 
-MIT. See `LICENSE`.
+MITNC-1.0 (MIT + NO CLAUDE License). See `LICENSE`.
+
+The license is MIT-style with an exclusion for Anthropic, PBC and its affiliates;
+see the license text for the exact terms. The license text is from
+[the-shop/mitnc](https://github.com/the-shop/mitnc).
